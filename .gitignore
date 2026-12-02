@@ -1,0 +1,30 @@
+# Data and exports: download the dataset from UCI instead (see README)
+*.xlsx
+*.xls
+*.csv
+*.parquet
+raw_files/
+bigquery_data/
+backup_*/
+*.zip
+
+# Environment-specific exports (they contain team members' email addresses)
+config/
+
+# Presentation and documents with screenshots of the Google Cloud console
+*.pptx
+*.pdf
+
+# Credentials: never commit these
+*.pem
+*.p12
+*key*.json
+credentials*.json
+.env
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+google-cloud-bigquery
+pandas
+db-dtypes
+pyarrow
+statsmodels
